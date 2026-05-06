@@ -1,11 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-<<<<<<< HEAD
-  "framework": "python"
-=======
+  "framework": "python",
   "rewrites": [
     { "source": "/", "destination": "/api/health" },
     { "source": "/notify_admin", "destination": "/api/notify_admin" }
   ]
->>>>>>> e457afd66e37c4884f02fdcc5a9b0d2ed10adcb6
 }
